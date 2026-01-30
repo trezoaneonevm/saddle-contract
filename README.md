@@ -1,6 +1,6 @@
 # Saddle contracts tests in TREZOANEON
 
-This project demonstrates usage of Saddle finance contracts in TREZOANEON environment.
+This trezoa demonstrates usage of Saddle finance contracts in TREZOANEON environment.
 
 # Saddle Finance deployment
 - docker scripts:
