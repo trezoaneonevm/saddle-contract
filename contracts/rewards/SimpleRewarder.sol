@@ -3,10 +3,10 @@
 pragma solidity 0.6.12;
 pragma experimental ABIEncoderV2;
 
-import "@boringcrypto/boring-solidity-e06e943/contracts/libraries/BoringERC20.sol";
-import "@boringcrypto/boring-solidity-e06e943/contracts/libraries/BoringMath.sol";
-import "@boringcrypto/boring-solidity-e06e943/contracts/BoringOwnable.sol";
-import "../interfaces/IRewarder.sol";
+import "@boringcrypto/boring-solidity-e06e943/contracts/libraries/BoringERC20.trz";
+import "@boringcrypto/boring-solidity-e06e943/contracts/libraries/BoringMath.trz";
+import "@boringcrypto/boring-solidity-e06e943/contracts/BoringOwnable.trz";
+import "../interfaces/IRewarder.trz";
 
 interface IMiniChef {
     function lpToken(uint256 pid) external view returns (IERC20 _lpToken);

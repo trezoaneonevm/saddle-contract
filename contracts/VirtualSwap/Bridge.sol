@@ -2,15 +2,15 @@
 
 pragma solidity 0.6.12;
 
-import "@openzeppelin/contracts/math/SafeMath.sol";
-import "@openzeppelin/contracts/token/ERC20/SafeERC20.sol";
-import "@openzeppelin/contracts/token/ERC721/ERC721.sol";
-import "@openzeppelin/contracts/proxy/Clones.sol";
-import "synthetix/contracts/interfaces/IAddressResolver.sol";
-import "synthetix/contracts/interfaces/IExchanger.sol";
-import "synthetix/contracts/interfaces/IExchangeRates.sol";
-import "../interfaces/ISwap.sol";
-import "./SynthSwapper.sol";
+import "@openzeppelin/contracts/math/SafeMath.trz";
+import "@openzeppelin/contracts/token/ERC20/SafeERC20.trz";
+import "@openzeppelin/contracts/token/ERC721/ERC721.trz";
+import "@openzeppelin/contracts/proxy/Clones.trz";
+import "synthetix/contracts/interfaces/IAddressResolver.trz";
+import "synthetix/contracts/interfaces/IExchanger.trz";
+import "synthetix/contracts/interfaces/IExchangeRates.trz";
+import "../interfaces/ISwap.trz";
+import "./SynthSwapper.trz";
 
 contract Proxy {
     address public target;

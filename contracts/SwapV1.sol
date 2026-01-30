@@ -2,13 +2,13 @@
 
 pragma solidity 0.6.12;
 
-import "@openzeppelin/contracts/math/SafeMath.sol";
-import "@openzeppelin/contracts/token/ERC20/SafeERC20.sol";
-import "@openzeppelin/contracts/proxy/Clones.sol";
-import "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol";
-import "./OwnerPausableUpgradeable.sol";
-import "./SwapUtilsV1.sol";
-import "./AmplificationUtilsV1.sol";
+import "@openzeppelin/contracts/math/SafeMath.trz";
+import "@openzeppelin/contracts/token/ERC20/SafeERC20.trz";
+import "@openzeppelin/contracts/proxy/Clones.trz";
+import "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.trz";
+import "./OwnerPausableUpgradeable.trz";
+import "./SwapUtilsV1.trz";
+import "./AmplificationUtilsV1.trz";
 
 /**
  * @title Swap - A StableSwap implementation in solidity.
@@ -34,7 +34,7 @@ contract SwapV1 is OwnerPausableUpgradeable, ReentrancyGuardUpgradeable {
     using AmplificationUtilsV1 for SwapUtilsV1.Swap;
 
     // Struct storing data responsible for automatic market maker functionalities. In order to
-    // access this data, this contract uses SwapUtils library. For more details, see SwapUtilsV1.sol
+    // access this data, this contract uses SwapUtils library. For more details, see SwapUtilsV1.trz
     SwapUtilsV1.Swap public swapStorage;
 
     // Maps token address to an index in the pool. Used to prevent duplicate tokens in the pool.

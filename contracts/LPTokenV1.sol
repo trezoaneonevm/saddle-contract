@@ -2,9 +2,9 @@
 
 pragma solidity 0.6.12;
 
-import "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20BurnableUpgradeable.sol";
-import "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol";
-import "./interfaces/ISwapV1.sol";
+import "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20BurnableUpgradeable.trz";
+import "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.trz";
+import "./interfaces/ISwapV1.trz";
 
 /**
  * @title Liquidity Provider Token

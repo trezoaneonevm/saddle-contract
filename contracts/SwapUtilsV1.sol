@@ -2,15 +2,15 @@
 
 pragma solidity 0.6.12;
 
-import "@openzeppelin/contracts/math/SafeMath.sol";
-import "@openzeppelin/contracts/token/ERC20/SafeERC20.sol";
-import "./AmplificationUtilsV1.sol";
-import "./LPToken.sol";
-import "./MathUtils.sol";
+import "@openzeppelin/contracts/math/SafeMath.trz";
+import "@openzeppelin/contracts/token/ERC20/SafeERC20.trz";
+import "./AmplificationUtilsV1.trz";
+import "./LPToken.trz";
+import "./MathUtils.trz";
 
 /**
  * @title SwapUtils library
- * @notice A library to be used within Swap.sol. Contains functions responsible for custody and AMM functionalities.
+ * @notice A library to be used within Swap.trz. Contains functions responsible for custody and AMM functionalities.
  * @dev Contracts relying on this library must initialize SwapUtils.Swap struct then use this library
  * for SwapUtils.Swap struct. Note that this library contains both functions called by users and admins.
  * Admin functions should be protected within contracts using this library.

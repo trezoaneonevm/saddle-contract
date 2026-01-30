@@ -2,11 +2,11 @@
 
 pragma solidity 0.8.6;
 
-import "@openzeppelin/contracts-4.2.0/token/ERC20/utils/SafeERC20.sol";
-import "@openzeppelin/contracts-4.2.0/utils/math/Math.sol";
-import "@openzeppelin/contracts-upgradeable-4.2.0/proxy/utils/Initializable.sol";
-import "@openzeppelin/contracts-4.2.0/utils/Context.sol";
-import "./SimpleGovernance.sol";
+import "@openzeppelin/contracts-4.2.0/token/ERC20/utils/SafeERC20.trz";
+import "@openzeppelin/contracts-4.2.0/utils/math/Math.trz";
+import "@openzeppelin/contracts-upgradeable-4.2.0/proxy/utils/Initializable.trz";
+import "@openzeppelin/contracts-4.2.0/utils/Context.trz";
+import "./SimpleGovernance.trz";
 
 /**
  * @title Vesting

@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 
 pragma solidity 0.6.12;
-import "@boringcrypto/boring-solidity-e06e943/contracts/libraries/BoringERC20.sol";
+import "@boringcrypto/boring-solidity-e06e943/contracts/libraries/BoringERC20.trz";
 
 interface IRewarder {
     using BoringERC20 for IERC20;

@@ -2,7 +2,7 @@
 
 pragma solidity 0.6.12;
 
-import "../../MathUtils.sol";
+import "../../MathUtils.trz";
 
 contract TestMathUtils {
     using MathUtils for uint256;

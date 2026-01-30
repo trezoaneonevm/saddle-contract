@@ -2,13 +2,13 @@
 
 pragma solidity 0.6.12;
 
-import "@openzeppelin/contracts/math/SafeMath.sol";
-import "@openzeppelin/contracts/token/ERC20/SafeERC20.sol";
-import "@openzeppelin/contracts/utils/ReentrancyGuard.sol";
-import "./OwnerPausable.sol";
-import "./SwapUtilsGuarded.sol";
-import "../MathUtils.sol";
-import "./Allowlist.sol";
+import "@openzeppelin/contracts/math/SafeMath.trz";
+import "@openzeppelin/contracts/token/ERC20/SafeERC20.trz";
+import "@openzeppelin/contracts/utils/ReentrancyGuard.trz";
+import "./OwnerPausable.trz";
+import "./SwapUtilsGuarded.trz";
+import "../MathUtils.trz";
+import "./Allowlist.trz";
 
 /**
  * @title Swap - A StableSwap implementation in solidity.
@@ -34,7 +34,7 @@ contract SwapGuarded is OwnerPausable, ReentrancyGuard {
     using SwapUtilsGuarded for SwapUtilsGuarded.Swap;
 
     // Struct storing data responsible for automatic market maker functionalities. In order to
-    // access this data, this contract uses SwapUtils library. For more details, see SwapUtilsGuarded.sol
+    // access this data, this contract uses SwapUtils library. For more details, see SwapUtilsGuarded.trz
     SwapUtilsGuarded.Swap public swapStorage;
 
     // Address to allowlist contract that holds information about maximum totaly supply of lp tokens

@@ -3,9 +3,9 @@
 pragma solidity 0.6.12;
 pragma experimental ABIEncoderV2;
 
-import "@openzeppelin/contracts/access/AccessControl.sol";
-import "../helper/BaseBoringBatchable.sol";
-import "../interfaces/IMasterRegistry.sol";
+import "@openzeppelin/contracts/access/AccessControl.trz";
+import "../helper/BaseBoringBatchable.trz";
+import "../interfaces/IMasterRegistry.trz";
 
 /**
  * @title MasterRegistry

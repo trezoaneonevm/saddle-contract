@@ -2,7 +2,7 @@
 
 pragma solidity 0.8.6;
 
-import "@openzeppelin/contracts-4.2.0/utils/Context.sol";
+import "@openzeppelin/contracts-4.2.0/utils/Context.trz";
 
 abstract contract SimpleGovernance is Context {
     address public governance;

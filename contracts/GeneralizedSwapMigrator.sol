@@ -3,10 +3,10 @@
 pragma solidity 0.6.12;
 pragma experimental ABIEncoderV2;
 
-import "./interfaces/ISwap.sol";
-import "./helper/BaseBoringBatchable.sol";
-import "@openzeppelin/contracts/token/ERC20/SafeERC20.sol";
-import "@openzeppelin/contracts/access/Ownable.sol";
+import "./interfaces/ISwap.trz";
+import "./helper/BaseBoringBatchable.trz";
+import "@openzeppelin/contracts/token/ERC20/SafeERC20.trz";
+import "@openzeppelin/contracts/access/Ownable.trz";
 
 /**
  * @title GeneralizedSwapMigrator

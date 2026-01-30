@@ -2,8 +2,8 @@
 
 pragma solidity 0.6.12;
 
-import "../../interfaces/ISwap.sol";
-import "hardhat/console.sol";
+import "../../interfaces/ISwap.trz";
+import "hardhat/console.trz";
 
 contract TestSwapReturnValues {
     using SafeMath for uint256;

@@ -2,7 +2,7 @@
 
 pragma solidity 0.8.6;
 
-import "@openzeppelin/contracts-4.2.0/proxy/Clones.sol";
+import "@openzeppelin/contracts-4.2.0/proxy/Clones.trz";
 
 /**
  * @title Cloner helper contract used to create minimal proxies

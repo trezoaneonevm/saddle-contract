@@ -2,7 +2,7 @@
 
 pragma solidity 0.6.12;
 
-import "./ISwap.sol";
+import "./ISwap.trz";
 
 interface ISwapFlashLoan is ISwap {
     function flashLoan(

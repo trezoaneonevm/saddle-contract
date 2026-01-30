@@ -2,10 +2,10 @@
 
 pragma solidity 0.6.12;
 
-import "./PermissionlessSwap.sol";
-import "./ShareProtocolFee.sol";
-import "../meta/MetaSwapUtils.sol";
-import "../meta/MetaSwap.sol";
+import "./PermissionlessSwap.trz";
+import "./ShareProtocolFee.trz";
+import "../meta/MetaSwapUtils.trz";
+import "../meta/MetaSwap.trz";
 
 /**
  * @title MetaSwap - A StableSwap implementation in solidity.
@@ -25,7 +25,7 @@ import "../meta/MetaSwap.sol";
  * As an example, if there is a Swap pool consisting of [DAI, USDC, USDT], then a MetaSwap pool can be created
  * with [sUSD, BaseSwapLPToken] to allow trades between either the LP token or the underlying tokens and sUSD.
  * Note that when interacting with MetaSwap, users cannot deposit or withdraw via underlying tokens. In that case,
- * `MetaSwapDeposit.sol` can be additionally deployed to allow interacting with unwrapped representations of the tokens.
+ * `MetaSwapDeposit.trz` can be additionally deployed to allow interacting with unwrapped representations of the tokens.
  *
  * @dev Most of the logic is stored as a library `MetaSwapUtils` for the sake of reducing contract's
  * deployment size.

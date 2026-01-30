@@ -2,12 +2,12 @@
 
 pragma solidity 0.8.6;
 
-import "@openzeppelin/contracts-4.2.0/security/Pausable.sol";
-import "@openzeppelin/contracts-4.2.0/token/ERC20/utils/SafeERC20.sol";
-import "@openzeppelin/contracts-4.2.0/proxy/Clones.sol";
-import "@openzeppelin/contracts-4.2.0/token/ERC20/extensions/ERC20VotesComp.sol";
-import "./Vesting.sol";
-import "./SimpleGovernance.sol";
+import "@openzeppelin/contracts-4.2.0/security/Pausable.trz";
+import "@openzeppelin/contracts-4.2.0/token/ERC20/utils/SafeERC20.trz";
+import "@openzeppelin/contracts-4.2.0/proxy/Clones.trz";
+import "@openzeppelin/contracts-4.2.0/token/ERC20/extensions/ERC20VotesComp.trz";
+import "./Vesting.trz";
+import "./SimpleGovernance.trz";
 
 /**
  * @title Saddle DAO token
@@ -46,7 +46,7 @@ contract SDL is ERC20Permit, Pausable, SimpleGovernance {
      * @param governance_ address of the governance who will own this contract
      * @param pausePeriod_ time in seconds since the deployment. After this period, this token can be unpaused
      * by the governance.
-     * @param vestingContractTarget_ logic contract of Vesting.sol to use for cloning
+     * @param vestingContractTarget_ logic contract of Vesting.trz to use for cloning
      */
     constructor(
         address governance_,

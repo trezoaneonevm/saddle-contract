@@ -2,15 +2,15 @@
 
 pragma solidity 0.6.12;
 
-import "synthetix/contracts/interfaces/ISynthetix.sol";
-import "@openzeppelin/contracts/token/ERC20/SafeERC20.sol";
-import "@openzeppelin/contracts-upgradeable/proxy/Initializable.sol";
-import "../interfaces/ISwap.sol";
+import "synthetix/contracts/interfaces/ISynthetix.trz";
+import "@openzeppelin/contracts/token/ERC20/SafeERC20.trz";
+import "@openzeppelin/contracts-upgradeable/proxy/Initializable.trz";
+import "../interfaces/ISwap.trz";
 
 /**
  * @title SynthSwapper
  * @notice Replacement of Virtual Synths in favor of gas savings. Allows swapping synths via the Synthetix protocol
- * or Saddle's pools. The `Bridge.sol` contract will deploy minimal clones of this contract upon initiating
+ * or Saddle's pools. The `Bridge.trz` contract will deploy minimal clones of this contract upon initiating
  * any cross-asset swaps.
  */
 contract SynthSwapper is Initializable {

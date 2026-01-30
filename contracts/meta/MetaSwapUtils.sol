@@ -2,16 +2,16 @@
 
 pragma solidity 0.6.12;
 
-import "@openzeppelin/contracts/math/SafeMath.sol";
-import "@openzeppelin/contracts/token/ERC20/SafeERC20.sol";
-import "../LPToken.sol";
-import "../interfaces/ISwap.sol";
-import "../MathUtils.sol";
-import "../SwapUtils.sol";
+import "@openzeppelin/contracts/math/SafeMath.trz";
+import "@openzeppelin/contracts/token/ERC20/SafeERC20.trz";
+import "../LPToken.trz";
+import "../interfaces/ISwap.trz";
+import "../MathUtils.trz";
+import "../SwapUtils.trz";
 
 /**
  * @title MetaSwapUtils library
- * @notice A library to be used within MetaSwap.sol. Contains functions responsible for custody and AMM functionalities.
+ * @notice A library to be used within MetaSwap.trz. Contains functions responsible for custody and AMM functionalities.
  *
  * MetaSwap is a modified version of Swap that allows Swap's LP token to be utilized in pooling with other tokens.
  * As an example, if there is a Swap pool consisting of [DAI, USDC, USDT]. Then a MetaSwap pool can be created

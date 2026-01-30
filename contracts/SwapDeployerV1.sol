@@ -2,9 +2,9 @@
 
 pragma solidity 0.6.12;
 
-import "@openzeppelin/contracts/access/Ownable.sol";
-import "@openzeppelin/contracts/proxy/Clones.sol";
-import "./interfaces/ISwapV1.sol";
+import "@openzeppelin/contracts/access/Ownable.trz";
+import "@openzeppelin/contracts/proxy/Clones.trz";
+import "./interfaces/ISwapV1.trz";
 
 contract SwapDeployerV1 is Ownable {
     event NewSwapPool(

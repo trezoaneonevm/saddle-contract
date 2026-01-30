@@ -2,8 +2,8 @@
 
 pragma solidity 0.6.12;
 
-import "./SwapV1.sol";
-import "./interfaces/IFlashLoanReceiver.sol";
+import "./SwapV1.trz";
+import "./interfaces/IFlashLoanReceiver.trz";
 
 /**
  * @title Swap - A StableSwap implementation in solidity.

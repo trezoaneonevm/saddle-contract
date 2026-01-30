@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 
 pragma solidity 0.6.12;
-import "../interfaces/IMasterRegistry.sol";
+import "../interfaces/IMasterRegistry.trz";
 
 abstract contract ShareProtocolFee {
     IMasterRegistry public immutable MASTER_REGISTRY;

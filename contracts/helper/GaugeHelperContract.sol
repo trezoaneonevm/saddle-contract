@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 pragma solidity 0.6.12;
 pragma experimental ABIEncoderV2;
-import "../interfaces/IMasterRegistry.sol";
-import "../interfaces/IPoolRegistry.sol";
+import "../interfaces/IMasterRegistry.trz";
+import "../interfaces/IPoolRegistry.trz";
 
 interface ILiquidityGaugeV5 {
     struct Reward {

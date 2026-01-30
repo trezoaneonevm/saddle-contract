@@ -2,8 +2,8 @@
 
 pragma solidity 0.6.12;
 
-import "./PermissionlessSwap.sol";
-import "../interfaces/IFlashLoanReceiver.sol";
+import "./PermissionlessSwap.trz";
+import "../interfaces/IFlashLoanReceiver.trz";
 
 abstract contract FlashLoanEnabled {
     // Total fee that is charged on all flashloans in BPS. Borrowers must repay the amount plus the flash loan fee.

@@ -3,14 +3,14 @@
 pragma solidity 0.6.12;
 pragma experimental ABIEncoderV2;
 
-import "@openzeppelin/contracts/access/AccessControl.sol";
-import "@openzeppelin/contracts/access/Ownable.sol";
-import "@openzeppelin/contracts/proxy/Clones.sol";
-import "../interfaces/ISwap.sol";
-import "../interfaces/IMetaSwap.sol";
-import "../interfaces/IMetaSwapDeposit.sol";
-import "../interfaces/IPoolRegistry.sol";
-import "../interfaces/IMasterRegistry.sol";
+import "@openzeppelin/contracts/access/AccessControl.trz";
+import "@openzeppelin/contracts/access/Ownable.trz";
+import "@openzeppelin/contracts/proxy/Clones.trz";
+import "../interfaces/ISwap.trz";
+import "../interfaces/IMetaSwap.trz";
+import "../interfaces/IMetaSwapDeposit.trz";
+import "../interfaces/IPoolRegistry.trz";
+import "../interfaces/IMasterRegistry.trz";
 
 /**
  * @title PermissionlessDeployer

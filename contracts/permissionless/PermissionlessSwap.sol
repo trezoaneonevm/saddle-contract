@@ -2,10 +2,10 @@
 
 pragma solidity 0.6.12;
 
-import "../Swap.sol";
-import "../interfaces/IMasterRegistry.sol";
-import "./PermissionlessSwapUtils.sol";
-import "./ShareProtocolFee.sol";
+import "../Swap.trz";
+import "../interfaces/IMasterRegistry.trz";
+import "./PermissionlessSwapUtils.trz";
+import "./ShareProtocolFee.trz";
 
 /**
  * @title Swap - A StableSwap implementation in solidity.

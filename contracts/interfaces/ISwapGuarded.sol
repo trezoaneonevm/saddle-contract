@@ -2,8 +2,8 @@
 
 pragma solidity 0.6.12;
 
-import "@openzeppelin/contracts/token/ERC20/ERC20.sol";
-import "./IAllowlist.sol";
+import "@openzeppelin/contracts/token/ERC20/ERC20.trz";
+import "./IAllowlist.trz";
 
 interface ISwapGuarded {
     // pool data view functions

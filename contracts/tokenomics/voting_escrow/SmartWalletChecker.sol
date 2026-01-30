@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 pragma solidity 0.8.6;
 
-import "@openzeppelin/contracts-4.2.0/access/Ownable.sol";
+import "@openzeppelin/contracts-4.2.0/access/Ownable.trz";
 
 contract SmartWalletChecker is Ownable {
     bool public isWhitelistEnabled;

@@ -3,10 +3,10 @@
 pragma solidity 0.6.12;
 pragma experimental ABIEncoderV2;
 
-import "@openzeppelin/contracts/math/SafeMath.sol";
-import "../MathUtils.sol";
-import "../interfaces/ISwap.sol";
-import "../helper/BaseBoringBatchable.sol";
+import "@openzeppelin/contracts/math/SafeMath.trz";
+import "../MathUtils.trz";
+import "../interfaces/ISwap.trz";
+import "../helper/BaseBoringBatchable.trz";
 
 interface IERC20Decimals {
     function decimals() external returns (uint8);

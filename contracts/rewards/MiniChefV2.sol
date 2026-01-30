@@ -3,12 +3,12 @@
 pragma solidity 0.6.12;
 pragma experimental ABIEncoderV2;
 
-import "@boringcrypto/boring-solidity-e06e943/contracts/libraries/BoringMath.sol";
-import "@boringcrypto/boring-solidity-e06e943/contracts/BoringBatchable.sol";
-import "@boringcrypto/boring-solidity-e06e943/contracts/BoringOwnable.sol";
-import "../libraries/SignedSafeMath.sol";
-import "../interfaces/IRewarder.sol";
-import "../interfaces/IMasterChef.sol";
+import "@boringcrypto/boring-solidity-e06e943/contracts/libraries/BoringMath.trz";
+import "@boringcrypto/boring-solidity-e06e943/contracts/BoringBatchable.trz";
+import "@boringcrypto/boring-solidity-e06e943/contracts/BoringOwnable.trz";
+import "../libraries/SignedSafeMath.trz";
+import "../interfaces/IRewarder.trz";
+import "../interfaces/IMasterChef.trz";
 
 /// @notice The (older) MasterChef contract gives out a constant number of SADDLE tokens per block.
 /// It is the only address with minting rights for SADDLE.

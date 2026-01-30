@@ -4,10 +4,10 @@
 
 pragma solidity 0.6.12;
 
-import "@openzeppelin/contracts/token/ERC20/ERC20Burnable.sol";
-import "@openzeppelin/contracts/access/Ownable.sol";
-import "@openzeppelin/contracts/math/SafeMath.sol";
-import "../interfaces/ISwapGuarded.sol";
+import "@openzeppelin/contracts/token/ERC20/ERC20Burnable.trz";
+import "@openzeppelin/contracts/access/Ownable.trz";
+import "@openzeppelin/contracts/math/SafeMath.trz";
+import "../interfaces/ISwapGuarded.trz";
 
 /**
  * @title Liquidity Provider Token

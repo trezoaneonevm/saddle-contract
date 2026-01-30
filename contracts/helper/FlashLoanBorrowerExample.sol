@@ -2,11 +2,11 @@
 
 pragma solidity 0.6.12;
 
-import "@openzeppelin/contracts/math/SafeMath.sol";
-import "@openzeppelin/contracts/token/ERC20/SafeERC20.sol";
-import "../interfaces/IFlashLoanReceiver.sol";
-import "../interfaces/ISwapFlashLoan.sol";
-import "hardhat/console.sol";
+import "@openzeppelin/contracts/math/SafeMath.trz";
+import "@openzeppelin/contracts/token/ERC20/SafeERC20.trz";
+import "../interfaces/IFlashLoanReceiver.trz";
+import "../interfaces/ISwapFlashLoan.trz";
+import "hardhat/console.trz";
 
 contract FlashLoanBorrowerExample is IFlashLoanReceiver {
     using SafeMath for uint256;

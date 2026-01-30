@@ -3,8 +3,8 @@
 pragma solidity 0.6.12;
 pragma experimental ABIEncoderV2;
 
-import "./interfaces/ISwap.sol";
-import "@openzeppelin/contracts/token/ERC20/SafeERC20.sol";
+import "./interfaces/ISwap.trz";
+import "@openzeppelin/contracts/token/ERC20/SafeERC20.trz";
 
 /**
  * @title SwapMigrator

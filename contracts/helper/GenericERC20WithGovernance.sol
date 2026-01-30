@@ -2,9 +2,9 @@
 
 pragma solidity 0.8.6;
 
-import "@openzeppelin/contracts-4.2.0/token/ERC20/ERC20.sol";
-import "@openzeppelin/contracts-4.2.0/access/Ownable.sol";
-import "../SimpleGovernance.sol";
+import "@openzeppelin/contracts-4.2.0/token/ERC20/ERC20.trz";
+import "@openzeppelin/contracts-4.2.0/access/Ownable.trz";
+import "../SimpleGovernance.trz";
 
 /**
  * @title Generic ERC20 token

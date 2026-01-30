@@ -2,9 +2,9 @@
 
 pragma solidity 0.6.12;
 
-import "./PermissionlessSwap.sol";
-import "./FlashLoanEnabled.sol";
-import "../interfaces/IFlashLoanReceiver.sol";
+import "./PermissionlessSwap.trz";
+import "./FlashLoanEnabled.trz";
+import "../interfaces/IFlashLoanReceiver.trz";
 
 /**
  * @title Swap - A StableSwap implementation in solidity.

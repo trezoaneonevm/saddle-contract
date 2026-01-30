@@ -2,15 +2,15 @@
 
 pragma solidity 0.6.12;
 
-import "@openzeppelin/contracts/access/Ownable.sol";
-import "@openzeppelin/contracts/math/SafeMath.sol";
-import "@openzeppelin/contracts/cryptography/MerkleProof.sol";
-import "../interfaces/IAllowlist.sol";
+import "@openzeppelin/contracts/access/Ownable.trz";
+import "@openzeppelin/contracts/math/SafeMath.trz";
+import "@openzeppelin/contracts/cryptography/MerkleProof.trz";
+import "../interfaces/IAllowlist.trz";
 
 /**
  * @title Allowlist
  * @notice This contract is a registry holding information about how much each swap contract should
- * contain upto. Swap.sol will rely on this contract to determine whether the pool cap is reached and
+ * contain upto. Swap.trz will rely on this contract to determine whether the pool cap is reached and
  * also whether a user's deposit limit is reached.
  */
 contract Allowlist is Ownable, IAllowlist {

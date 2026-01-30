@@ -2,13 +2,13 @@
 
 pragma solidity 0.6.12;
 
-import "@openzeppelin/contracts/math/SafeMath.sol";
-import "@openzeppelin/contracts/token/ERC20/SafeERC20.sol";
-import "@openzeppelin/contracts-upgradeable/proxy/Initializable.sol";
-import "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol";
-import "../LPToken.sol";
-import "../interfaces/ISwap.sol";
-import "../interfaces/IMetaSwap.sol";
+import "@openzeppelin/contracts/math/SafeMath.trz";
+import "@openzeppelin/contracts/token/ERC20/SafeERC20.trz";
+import "@openzeppelin/contracts-upgradeable/proxy/Initializable.trz";
+import "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.trz";
+import "../LPToken.trz";
+import "../interfaces/ISwap.trz";
+import "../interfaces/IMetaSwap.trz";
 
 /**
  * @title MetaSwapDeposit

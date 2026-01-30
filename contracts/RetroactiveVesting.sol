@@ -2,8 +2,8 @@
 
 pragma solidity 0.8.6;
 
-import "@openzeppelin/contracts-4.2.0/token/ERC20/utils/SafeERC20.sol";
-import "@openzeppelin/contracts-4.2.0/utils/cryptography/MerkleProof.sol";
+import "@openzeppelin/contracts-4.2.0/token/ERC20/utils/SafeERC20.trz";
+import "@openzeppelin/contracts-4.2.0/utils/cryptography/MerkleProof.trz";
 
 /**
  * @title RetroactiveVesting
