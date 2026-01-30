@@ -2,10 +2,10 @@ import chai from "chai"
 import { deployContract, solidity } from "ethereum-waffle"
 import { BigNumber, Signer, Wallet } from "ethers"
 import { deployments } from "hardhat"
-import GenericERC20Artifact from "../build/artifacts/contracts/helper/GenericERC20.sol/GenericERC20.json"
-import LPTokenArtifact from "../build/artifacts/contracts/LPToken.sol/LPToken.json"
-import MetaSwapArtifact from "../build/artifacts/contracts/meta/MetaSwap.sol/MetaSwap.json"
-import MetaSwapDepositArtifact from "../build/artifacts/contracts/meta/MetaSwapDeposit.sol/MetaSwapDeposit.json"
+import GenericERC20Artifact from "../build/artifacts/contracts/helper/GenericERC20.trz/GenericERC20.json"
+import LPTokenArtifact from "../build/artifacts/contracts/LPToken.trz/LPToken.json"
+import MetaSwapArtifact from "../build/artifacts/contracts/meta/MetaSwap.trz/MetaSwap.json"
+import MetaSwapDepositArtifact from "../build/artifacts/contracts/meta/MetaSwapDeposit.trz/MetaSwapDeposit.json"
 import {
   GenericERC20,
   LPToken,

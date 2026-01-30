@@ -67,7 +67,7 @@ let config: HardhatUserConfig = {
       },
     ],
     overrides: {
-      "contracts/helper/Multicall3.sol": {
+      "contracts/helper/Multicall3.trz": {
         version: "0.8.12",
         settings: {
           optimizer: {

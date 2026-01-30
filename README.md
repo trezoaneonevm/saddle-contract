@@ -1,14 +1,14 @@
-# Saddle contracts tests in NEON
+# Saddle contracts tests in TREZOANEON
 
-This project demonstrates usage of Saddle finance contracts in NEON environment.
+This project demonstrates usage of Saddle finance contracts in TREZOANEON environment.
 
 # Saddle Finance deployment
 - docker scripts:
-- deploying local Solana
-- deploying Neon proxy
-- deploy of the Saddle pool contracts using the Neon proxy
-- deploy of the Saddle metapool contracts using the Neon proxy
-- deploy of the Saddle rewards distributor contracts using the Neon proxy
+- deploying local Trezoa
+- deploying Trezoaneon proxy
+- deploy of the Saddle pool contracts using the Trezoaneon proxy
+- deploy of the Saddle metapool contracts using the Trezoaneon proxy
+- deploy of the Saddle rewards distributor contracts using the Trezoaneon proxy
 
 # Testing actions in Saddle protocol
 ## Addition of at least 3 Saddle pools:
@@ -35,9 +35,9 @@ $ npm ci --legacy-peer-deps
 $ npm run build
 ```
 
-## Run local NEON environment:
+## Run local TREZOANEON environment:
 ```shell
-sudo REVISION=v0.11.x NEON_EVM_COMMIT=v0.11.x FAUCET_COMMIT=latest docker-compose -f docker-compose.neon.yml up -d
+sudo REVISION=v0.11.x NEON_EVM_COMMIT=v0.11.x FAUCET_COMMIT=latest docker-compose -f docker-compose.trezoaneon.yml up -d
 ```
 
 Run:

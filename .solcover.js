@@ -8,10 +8,10 @@ module.exports = {
     'guarded/',
     'helper/',
     'libraries/',
-    'AmplificationUtilsV1.sol',
-    'SwapFlashLoanV1.sol',
-    'SwapUtilsV1.sol',
-    'SwapV1.sol'
+    'AmplificationUtilsV1.trz',
+    'SwapFlashLoanV1.trz',
+    'SwapUtilsV1.trz',
+    'SwapV1.trz'
   ],
   mocha: {
     grep: "@skip-on-coverage", // Find everything with this tag
